@@ -1,10 +1,10 @@
 # Eyes
 
-*A little gaze, made of dots, with a little love.* ♡ ♥ ♡
+*A little gaze, made of dots, with a little love. ♡ ♥ ♡* ♡ ♥ ♡
 
-<video src="Eyes.mp4" autoplay muted loop playsinline controls width="720">
-  <a href="Eyes.mp4">Watch the animation</a>
-</video>
+![A little love, one dot at a time](eyes-preview.gif)
+
+[Watch the full animation](Eyes.mp4)
 
 ### Run
 
